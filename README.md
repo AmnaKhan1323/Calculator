@@ -1,3 +1,17 @@
+# Calculator
+
+A calculator web application built with TypeScript.
+
+## Run locally
+
+Run `npm install`, then use the scripts in `package.json` to build/run.
+
+## Author
+
+Built by [Amna Khan](https://github.com/AmnaKhan1323) — [Portfolio](https://amnakhan1323.github.io/Portfolio/) · [LinkedIn](https://linkedin.com/in/amna-khan-38843b204)
+
+---
+
 # 🧮 Calculator
 
 A calculator web application built with TypeScript, supporting standard arithmetic operations through a clean, typed codebase.
